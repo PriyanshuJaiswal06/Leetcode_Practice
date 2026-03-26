@@ -7,3 +7,5 @@ class Solution:
         for i in word2:
             string2 += i
         return string1 == string2
+    #something to push on the github, Don't have any new thing to do today, so...
+    
