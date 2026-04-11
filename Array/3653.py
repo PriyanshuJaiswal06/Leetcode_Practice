@@ -1,5 +1,5 @@
 class Solution:
-    def xorAfterQueries(self, nums: List[int], queries: List[List[int]]) -> int:
+    def xorAfterQueries(self, nums: list[int], queries: list[list[int]]) -> int:
         nums_len =len(nums)
         XOR = 0
         queries_len = len(queries)
