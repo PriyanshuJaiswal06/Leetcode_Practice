@@ -12,4 +12,3 @@ class Solution:
             if x in words[i]:
                 indices.append(i)
         return indices
-                
