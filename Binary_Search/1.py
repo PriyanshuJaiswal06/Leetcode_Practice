@@ -1,2 +1,3 @@
 words = [1, 2, 3, 4, 5, 5, 6]
 (word for word in words)
+#something
