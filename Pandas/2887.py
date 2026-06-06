@@ -2,4 +2,5 @@ import pandas as pd
 
 def fillMissingValues(products: pd.DataFrame) -> pd.DataFrame:
     df = pd.DataFrame(products)
-    return df.fillna(0)
+    df["quantity"] = df["quantity"].fillna(0)
+    return df
