@@ -5,5 +5,3 @@ class Solution:
         people.sort(key=lambda x: x[1], reverse=True)
 
         return [name for name, height in people]
-
-#A comment 
